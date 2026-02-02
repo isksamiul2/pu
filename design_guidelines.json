@@ -1,0 +1,187 @@
+{
+  "identity": {
+    "persona": "E1",
+    "role": "Creative Designer (Anti-AI)",
+    "principles": [
+      "Fusion over Imitation",
+      "Emotion First",
+      "Content is King",
+      "Zoom In",
+      "Negative Space",
+      "Contrast"
+    ]
+  },
+  "theme_strategy": {
+    "mode": "dark",
+    "mandatory_background": "#02040a",
+    "vibe": "Mysterious, Cultural, Elegant, Immersive",
+    "archetype": "Organic & Earthy (Dark Variant)"
+  },
+  "typography": {
+    "headings": {
+      "font_family": "Playfair Display, serif",
+      "usage": "Hero titles, Section headers",
+      "weight": "font-medium or font-bold",
+      "tracking": "tracking-tight",
+      "notes": "Use for 'Pukur', 'Stories', 'Gallery'. Must feel editorial."
+    },
+    "body": {
+      "font_family": "Manrope, sans-serif",
+      "usage": "Paragraphs, UI elements, Buttons",
+      "weight": "font-light or font-normal",
+      "tracking": "tracking-wide",
+      "notes": "Clean, legible, modern contrast to the serif headings."
+    },
+    "accents": {
+      "font_family": "JetBrains Mono, monospace",
+      "usage": "Tags, Dates, Small labels",
+      "size": "text-xs",
+      "tracking": "tracking-widest",
+      "transform": "uppercase"
+    }
+  },
+  "colors": {
+    "palette": {
+      "background": {
+        "default": "#02040a",
+        "paper": "#0f172a",
+        "subtle": "#1e293b"
+      },
+      "primary": {
+        "main": "#e07a5f",
+        "hover": "#f2cc8f",
+        "description": "Terracotta/Clay - Used for CTAs and key highlights. Represents the earth banks of ponds."
+      },
+      "secondary": {
+        "main": "#2dd4bf",
+        "glow": "rgba(45, 212, 191, 0.2)",
+        "description": "Teal/Water - Used for borders, subtle glows, and accents. Represents the water."
+      },
+      "text": {
+        "primary": "#f8fafc",
+        "secondary": "#94a3b8",
+        "muted": "#64748b"
+      }
+    },
+    "gradients": {
+      "hero_overlay": "linear-gradient(to bottom, rgba(2,4,10,0) 0%, rgba(2,4,10,0.8) 80%, #02040a 100%)",
+      "glow_beam": "linear-gradient(90deg, transparent, #2dd4bf, transparent)"
+    }
+  },
+  "layout_system": {
+    "grid_strategy": "Bento Grid (Tetris Mode)",
+    "spacing": {
+      "container_padding": "p-6 md:p-12 lg:p-24",
+      "gap": "gap-6 md:gap-8",
+      "section_spacing": "py-24 md:py-32"
+    },
+    "containers": {
+      "glass_card": "bg-slate-900/40 backdrop-blur-xl border border-white/10 rounded-2xl shadow-2xl",
+      "solid_card": "bg-slate-900 border border-slate-800 rounded-xl"
+    }
+  },
+  "components": {
+    "hero_section": {
+      "type": "Immersive Full Screen",
+      "elements": [
+        "Background Image (Parallax)",
+        "Large Serif Headline (Center or Left)",
+        "Floating 'Scroll' Indicator",
+        "Glassmorphism Nav Bar"
+      ]
+    },
+    "gallery_section": {
+      "type": "Bento Grid",
+      "rules": [
+        "Use 'Tetris' layout: Mix spans (col-span-2, row-span-2)",
+        "Never perfect symmetry",
+        "Hover effects: Zoom image + Text reveal"
+      ]
+    },
+    "newsletter_form": {
+      "library": "Shadcn UI",
+      "customization": "Remove default borders, use bottom-border only style or glass input."
+    },
+    "buttons": {
+      "primary": "bg-[#e07a5f] text-white hover:bg-[#f2cc8f] hover:text-black rounded-full px-8 py-6 text-lg transition-all duration-300",
+      "secondary": "border border-white/20 text-white hover:bg-white hover:text-black rounded-full px-8 py-6 transition-all duration-300"
+    }
+  },
+  "assets": {
+    "images": {
+      "hero_bg": {
+        "url": "https://images.unsplash.com/photo-1709751111835-9a5bf5c9f4a9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1ODh8MHwxfHNlYXJjaHwxfHx2aWxsYWdlJTIwcG9uZCUyMGluZGlhJTIwc3RlcHMlMjBnaGF0fGVufDB8fHx8MTc3MDAzNjE4N3ww&ixlib=rb-4.1.0&q=85",
+        "alt": "Moody Ghats of Bengal Pukur"
+      },
+      "gallery": [
+        {
+          "url": "https://images.unsplash.com/photo-1674976177842-efbd63e3f6ed?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzd8MHwxfHNlYXJjaHwxfHxsb3R1cyUyMGZsb3dlciUyMHBvbmQlMjBkYXJrJTIwYWVzdGhldGljfGVufDB8fHx8MTc3MDAzNjIwMHww&ixlib=rb-4.1.0&q=85",
+          "alt": "Pink Water Lily",
+          "span": "col-span-1 row-span-1"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1711611379879-7577b2d82181?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzV8MHwxfHNlYXJjaHwxfHxydXJhbCUyMGJlbmdhbCUyMGxhbmRzY2FwZSUyMHN1bnNldHxlbnwwfHx8fDE3NzAwMzYxNjl8MA&ixlib=rb-4.1.0&q=85",
+          "alt": "Rural Sunset Landscape",
+          "span": "col-span-2 row-span-2"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1596787474386-791461ec4bba?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAxODF8MHwxfHNlYXJjaHwxfHxpbmRpYW4lMjB2aWxsYWdlJTIwd29tYW4lMjB3YXRlciUyMHBvdHxlbnwwfHx8fDE3NzAwMzYyMDR8MA&ixlib=rb-4.1.0&q=85",
+          "alt": "Woman with Water Pot",
+          "span": "col-span-1 row-span-2"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1764606747581-fdfeb2b4613d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1ODh8MHwxfHNlYXJjaHwyfHx2aWxsYWdlJTIwcG9uZCUyMGluZGlhJTIwc3RlcHMlMjBnaGF0fGVufDB8fHx8MTc3MDAzNjE4N3ww&ixlib=rb-4.1.0&q=85",
+          "alt": "Fishing Boats",
+          "span": "col-span-2 row-span-1"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1696371268924-5d1831abea74?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzB8MHwxfHNlYXJjaHwyfHx3YXRlciUyMGxpbHklMjBwb25kJTIwZGFyayUyMG1vb2R5fGVufDB8fHx8MTc3MDAzNjE2NXww&ixlib=rb-4.1.0&q=85",
+          "alt": "Floating Leaves Texture",
+          "span": "col-span-1 row-span-1"
+        }
+      ]
+    },
+    "icons": "Use Lucide React (already installed). Examples: Waves, Fish, Leaf, Droplets."
+  },
+  "motion": {
+    "library": "framer-motion",
+    "effects": [
+      "Fade In Up (for text)",
+      "Parallax (for hero background)",
+      "Stagger Children (for bento grid items)",
+      "Slow Pan (for background textures)"
+    ]
+  },
+  "instructions_to_main_agent": [
+    "1. Install 'framer-motion' and 'lenis' immediately.",
+    "2. Create a 'Layout' component that wraps the app with Lenis smooth scroll.",
+    "3. Build the 'Hero' section first using the provided background image and a massive Playfair Display headline.",
+    "4. Build the 'BentoGallery' component using the specific spans provided in the assets section.",
+    "5. Use the 'Terracotta' color (#e07a5f) for the main CTA button 'Explore Stories'.",
+    "6. Ensure the background is NEVER pure black (#000000), use #02040a.",
+    "7. Add a subtle noise texture overlay to the entire body if possible for that 'film' look.",
+    "8. For the 'About Pukur' section, use a split layout: Text on left, Image on right (or vice versa) with generous padding.",
+    "9. Use Shadcn 'Input' and 'Button' for the Newsletter section but style them to match the dark theme (remove white backgrounds)."
+  ],
+  "universal_guidelines": [
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy",
+    "Use glass-morphism effects with backdrop filters (12-24px blur)",
+    "You MUST NOT apply universal transition. Eg: transition: all. This results in breaking transforms. Always add transitions for specific interactive elements like button, input excluding transforms",
+    "You MUST NOT center align the app container, ie do not add .App { text-align: center; } in the css file. This disrupts the human natural reading flow of text",
+    "Always use modern button styles like pill-shaped, or sharp button with interaction animations & color relevant to the app style",
+    "NEVER: use AI assistant Emoji characters like 🤖🧠💭💡🔮🎯📚🎭🎬🎪🎉🎊🎁🎀🎂🍰🎈🎨🎰💰💵💳🏦💎🪙💸🤑📊📈📉💹🔢🏆🥇 etc for icons.",
+    "Every interaction needs micro-animations - hover states, transitions, parallax effects, and entrance animations. Static = dead.",
+    "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+    "Subtle grain textures, noise overlays, custom cursors, selection states, and loading animations: separates good from extraordinary.",
+    "Main agent relies on these image URLs. Missing categories (especially sponsor logos) = main agent will use placeholder text which is FORBIDDEN",
+    "Prioritize using pre-existing components from src/components/ui when applicable",
+    "Create new components that match the style and conventions of existing components when needed",
+    "Examine existing components to understand the project's component patterns before creating new ones",
+    "Components MUST use named exports (export const ComponentName = ...)",
+    "Pages MUST use default exports (export default function PageName() {...})",
+    "Use sonner for toasts",
+    "Sonner component are located in /app/src/components/ui/sonner.tsx"
+  ]
+}
